@@ -3,12 +3,57 @@
 // ---------- MY SONGS: one line per song, keep the comma at the end ----------
 const MY_SONGS = [
   {
-    title: "Macala",
+    title: "Dhabi",
+    genre: "Amapiano",
+    bpm: 113,
+    key: "C min",
+    mood: "Hype",
+    file: "audio/Dhabi.mp3",
+  },
+
+  {
+    title: "Fakestep",
+    genre: "Hiphop",
+    bpm: 147,
+    key: "C min",
+    mood: "Hype",
+    file: "audio/Fakestep.mp3",
+  },
+
+  {
+    title: "iHolo",
+    genre: "Gqom",
+    bpm: 120,
+    key: "C min",
+    mood: "Hype",
+    file: "audio/iHolo.mp3",
+  },
+
+  {
+    title: "Jepa",
+    genre: "Amapiano",
+    bpm: 113,
+    key: "C min",
+    mood: "Hype",
+    file: "audio/Jepa.mp3",
+  },
+
+  {
+    title: "Racic",
+    genre: "Hiphop",
+    bpm: 147,
+    key: "C min",
+    mood: "Hype",
+    file: "audio/Racic.mp3",
+  },
+
+  {
+    title: "Amabala",
     genre: "Amapiano",
     bpm: 112,
     key: "C min",
     mood: "Hype",
-    file: "audio/Macala.mp3",
+    file: "audio/Amabala.mp3",
   },
 
   {
@@ -27,6 +72,24 @@ const MY_SONGS = [
     key: "C min",
     mood: "Hype",
     file: "audio/Blood.mp3",
+  },
+
+  {
+    title: "Enemy",
+    genre: "Hiphop",
+    bpm: 147,
+    key: "C min",
+    mood: "Hype",
+    file: "audio/Enemy.mp3",
+  },
+
+  {
+    title: "RareShxt",
+    genre: "Amapiano",
+    bpm: 112,
+    key: "C min",
+    mood: "Hype",
+    file: "audio/RareShxt.mp3",
   },
 ];
 // ----------------------------------------------------------------------------
