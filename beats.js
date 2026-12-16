@@ -31,7 +31,7 @@ const MY_SONGS = [
 ];
 // ----------------------------------------------------------------------------
 const STORE = {
-  whatsapp: "27 65 729 0480", // your number with country code, digits only, e.g. "27XXXXXXXXX"
+  whatsapp: "27657290480", // your number with country code, digits only, e.g. "27XXXXXXXXX"
   email: "idbiggboy@gmail.com", // your email address
   currency: "R",
   dealEvery3: true, // buy 3 beats, the cheapest one is free
