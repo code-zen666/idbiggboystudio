@@ -12,15 +12,6 @@ const MY_SONGS = [
   },
 
   {
-    title: "Artery",
-    genre: "Hiphop",
-    bpm: 147,
-    key: "C min",
-    mood: "Hype",
-    file: "audio/Artery.mp3",
-  },
-
-  {
     title: "Blood",
     genre: "Hiphop",
     bpm: 138,
