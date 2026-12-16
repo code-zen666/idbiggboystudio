@@ -17,7 +17,7 @@ const MY_SONGS = [
     bpm: 140,
     key: "C min",
     mood: "Hype",
-    file: "audio/Artery.wav",
+    file: "audio/Artery.mp3",
   },
 
   {
@@ -26,7 +26,7 @@ const MY_SONGS = [
     bpm: 140,
     key: "C min",
     mood: "Hype",
-    file: "audio/Blood.wav",
+    file: "audio/Blood.mp3",
   },
 ];
 // ----------------------------------------------------------------------------
