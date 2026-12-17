@@ -91,6 +91,15 @@ const MY_SONGS = [
     mood: "Hype",
     file: "audio/RareShxt.mp3",
   },
+
+  {
+    title: "Macala",
+    genre: "Amapiano",
+    bpm: 112,
+    key: "C min",
+    mood: "Hype",
+    file: "audio/Macala.mp3",
+  },
 ];
 // ----------------------------------------------------------------------------
 const STORE = {
